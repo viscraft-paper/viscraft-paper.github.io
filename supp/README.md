@@ -13,7 +13,7 @@ this folder.
 ## What is here
 
 - **Section 1 · AnimeShooter150 (end-to-end pipelines):** twelve
-  evaluation windows, eight pipeline arms each.
+  evaluation windows, four pipeline arms each.
 - **Section 2 · VisCraftBench (storyboard pipelines):** fourteen
   cases, three methods each.
 
