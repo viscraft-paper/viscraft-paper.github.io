@@ -82,10 +82,16 @@ def main() -> int:
     for p in sorted(STATIC.glob("*.pdf")):
         scrub_pdf(p)
     bad = False
+    root = Path(__file__).parent
+    # Audit everything shipped: static assets, root pages, and the two
+    # sub-sites (supplementary examples, human-study materials). Sub-site
+    # files are audited only -- never rewritten -- since they are pre-built.
     files = (
         sorted(STATIC.iterdir())
-        + sorted(Path(__file__).parent.glob("*.html"))
-        + sorted(Path(__file__).parent.glob("*.md"))
+        + sorted(root.glob("*.html"))
+        + sorted(root.glob("*.md"))
+        + sorted((root / "supp").rglob("*"))
+        + sorted((root / "study").rglob("*"))
         + [Path(__file__)]
     )
     for p in files:

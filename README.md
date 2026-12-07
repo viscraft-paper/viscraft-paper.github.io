@@ -6,8 +6,12 @@ Static project page for the VisCraft submission (double-blind). No build step: o
 ## Contents
 
 - `index.html` — the page (title, abstract, method + teaser, qualitative results, results tables, BibTeX placeholder)
-- `static/` — figures as PNG (web) and PDF (download)
-- `scrub_assets.py` — strips PNG metadata and audits every shipped asset for identity strings
+- `static/` — figures as PNG/JPG (web) and PDF (download)
+- `supp/` — supplementary video examples, linked from the page but robots-disallowed
+- `study/` — human-study materials, robots-disallowed, not linked from the page
+- `robots.txt` — disallows `/supp/` and `/study/`
+- `scrub_assets.py` — strips PNG/PDF metadata in `static/` and audits every shipped
+  asset (`static/`, `supp/`, `study/`, root pages) for identity strings
 
 ## Publish checklist (keep it anonymous)
 
